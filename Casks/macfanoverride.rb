@@ -1,6 +1,6 @@
 cask "macfanoverride" do
   version "1.0.0"
-  sha256 "50c0abb0ff590120bfa9bf9009a279398cc80df8d4318b31dc5f5070ffacde9c"
+  sha256 "ef422316e44a671990e862cb9f0351ba1d3fff6970194da2fda2c2c32c1a6db2"
 
   url "https://github.com/huntly-digital/MacFanOverride/releases/download/v#{version}/MacFanOverride-#{version}.zip"
   name "MacFanOverride"
